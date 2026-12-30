@@ -12,7 +12,7 @@ def check(comp,user):
         return -1
     return 1
 
-r=int(input("enter a no. round "))
+r=int(input("enter a no. round -> "))
 c=["Stone","Paper","Scissor"] 
 i=1
 while(i<=r):      
